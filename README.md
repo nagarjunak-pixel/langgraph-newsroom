@@ -42,6 +42,8 @@ newsroom --db-path /tmp/newsroom.sqlite3
 - `POST /runs` — Start a 3-stage newsroom run and pause cleanly at the human approval checkpoint.
 - `GET /runs/{thread_id}` — Inspect checkpointed draft, citation coverage, and verification risk flags.
 - `POST /runs/{thread_id}/decision` — Resume from checkpoint with `approve`, `revise`, or `reject`.
+- `POST /governance/plane-route` (`v1.2.0`) — Separate cross-table modeled semantic reads from governed MCP/OData write actions (`route_read_vs_mcp_write_plane`).
+- `POST /governance/context-checkpoint` (`v1.2.0`) — Offload oversized raw tool payloads into paged pointers (`PointerContextOffloader`) and compress older reasoning steps into citation-preserving `TruSuCo` checkpoints (`arXiv:2611.31621`).
 
 ## Author & License
 
